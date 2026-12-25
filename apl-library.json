@@ -1,0 +1,20 @@
+{
+  "name": "langchain_pinecone",
+  "package": "langchain-pinecone",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_pinecone للغة APL",
+  "description": "مكتبة langchain_pinecone للغة APL. كلمات عربية للغة APL تلف حزمة langchain_pinecone.",
+  "entry": "langchain_pinecone_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-pinecone"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_pinecone"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_pinecone"
+}
