@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة langchain_pinecone للغة APL
 
 مكتبة langchain_pinecone للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_pinecone`.
